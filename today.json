@@ -1,15 +1,6 @@
 {
- "date": "2026-11-30",
- "buys": {
-  "SN": {
-   "price": 235.7,
-   "stop": 216.55,
-   "sma50": 202.03,
-   "time": "morning",
-   "now": 235.7,
-   "since": 0.0
-  }
- },
+ "date": "2026-12-01",
+ "buys": {},
  "cancelled": [],
  "sell_alerts": []
 }
