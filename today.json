@@ -6,23 +6,39 @@
    "stop": 172.48,
    "sma50": 180.99,
    "time": "morning",
-   "now": 194.39,
-   "since": 0.0
+   "now": 194.59,
+   "since": 0.1
   },
   "SN": {
    "price": 240.42,
    "stop": 221.41,
    "sma50": 203.49,
    "time": "morning",
-   "now": 240.42,
-   "since": 0.0
+   "now": 243.43,
+   "since": 1.25
   },
   "JAZZ": {
    "price": 244.36,
    "stop": 228.22,
    "sma50": 228.79,
    "time": "morning",
-   "now": 244.36,
+   "now": 248.68,
+   "since": 1.77
+  },
+  "DXCM": {
+   "price": 84.97,
+   "stop": 79.41,
+   "sma50": 83.43,
+   "time": "8am",
+   "now": 84.97,
+   "since": 0.0
+  },
+  "HUM": {
+   "price": 423.13,
+   "stop": 380.9,
+   "sma50": 411.82,
+   "time": "8am",
+   "now": 423.13,
    "since": 0.0
   }
  },
