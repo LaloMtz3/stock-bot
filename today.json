@@ -6,39 +6,55 @@
    "stop": 172.48,
    "sma50": 180.99,
    "time": "morning",
-   "now": 194.59,
-   "since": 0.1
+   "now": 194.29,
+   "since": -0.05
   },
   "SN": {
    "price": 240.42,
    "stop": 221.41,
    "sma50": 203.49,
    "time": "morning",
-   "now": 243.43,
-   "since": 1.25
+   "now": 247.61,
+   "since": 2.99
   },
   "JAZZ": {
    "price": 244.36,
    "stop": 228.22,
    "sma50": 228.79,
    "time": "morning",
-   "now": 248.68,
-   "since": 1.77
+   "now": 254.28,
+   "since": 4.06
   },
   "DXCM": {
    "price": 84.97,
    "stop": 79.41,
    "sma50": 83.43,
    "time": "8am",
-   "now": 84.97,
-   "since": 0.0
+   "now": 85.93,
+   "since": 1.13
   },
   "HUM": {
    "price": 423.13,
    "stop": 380.9,
    "sma50": 411.82,
    "time": "8am",
-   "now": 423.13,
+   "now": 425.14,
+   "since": 0.48
+  },
+  "ENTG": {
+   "price": 155.24,
+   "stop": 130.8,
+   "sma50": 147.9,
+   "time": "10am",
+   "now": 155.24,
+   "since": 0.0
+  },
+  "BNY": {
+   "price": 151.78,
+   "stop": 144.6,
+   "sma50": 146.63,
+   "time": "10am",
+   "now": 151.78,
    "since": 0.0
   }
  },
