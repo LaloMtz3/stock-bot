@@ -1,6 +1,31 @@
 {
- "date": "2026-12-01",
- "buys": {},
+ "date": "2026-12-02",
+ "buys": {
+  "ATI": {
+   "price": 194.39,
+   "stop": 172.48,
+   "sma50": 180.99,
+   "time": "morning",
+   "now": 194.39,
+   "since": 0.0
+  },
+  "SN": {
+   "price": 240.42,
+   "stop": 221.41,
+   "sma50": 203.49,
+   "time": "morning",
+   "now": 240.42,
+   "since": 0.0
+  },
+  "JAZZ": {
+   "price": 244.36,
+   "stop": 228.22,
+   "sma50": 228.79,
+   "time": "morning",
+   "now": 244.36,
+   "since": 0.0
+  }
+ },
  "cancelled": [],
  "sell_alerts": []
 }
