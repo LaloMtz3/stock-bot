@@ -6,23 +6,79 @@
    "stop": 175.47,
    "sma50": 181.2,
    "time": "morning",
-   "now": 197.19,
-   "since": 0.0
+   "now": 204.54,
+   "since": 3.73
   },
   "ENTG": {
    "price": 153.67,
    "stop": 129.1,
    "sma50": 147.87,
    "time": "morning",
-   "now": 153.67,
-   "since": 0.0
+   "now": 167.4,
+   "since": 8.93
   },
   "BNY": {
    "price": 150.37,
    "stop": 143.09,
    "sma50": 146.61,
    "time": "morning",
-   "now": 150.37,
+   "now": 148.82,
+   "since": -1.03
+  },
+  "CSCO": {
+   "price": 111.14,
+   "stop": 102.58,
+   "sma50": 104.65,
+   "time": "11am",
+   "now": 111.14,
+   "since": 0.0
+  },
+  "SNX": {
+   "price": 246.2,
+   "stop": 224.13,
+   "sma50": 245.97,
+   "time": "11am",
+   "now": 246.2,
+   "since": 0.0
+  },
+  "APH": {
+   "price": 83.63,
+   "stop": 75.22,
+   "sma50": 80.29,
+   "time": "11am",
+   "now": 83.63,
+   "since": 0.0
+  },
+  "OKE": {
+   "price": 91.35,
+   "stop": 87.21,
+   "sma50": 89.33,
+   "time": "11am",
+   "now": 91.35,
+   "since": 0.0
+  },
+  "WCC": {
+   "price": 339.52,
+   "stop": 306.92,
+   "sma50": 335.97,
+   "time": "11am",
+   "now": 339.52,
+   "since": 0.0
+  },
+  "NUE": {
+   "price": 262.73,
+   "stop": 244.56,
+   "sma50": 254.74,
+   "time": "11am",
+   "now": 262.73,
+   "since": 0.0
+  },
+  "PLTR": {
+   "price": 184.12,
+   "stop": 165.55,
+   "sma50": 182.04,
+   "time": "11am",
+   "now": 184.12,
    "since": 0.0
   }
  },
