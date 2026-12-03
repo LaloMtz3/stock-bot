@@ -6,82 +6,101 @@
    "stop": 175.47,
    "sma50": 181.2,
    "time": "morning",
-   "now": 204.54,
-   "since": 3.73
+   "now": 203.5,
+   "since": 3.2
   },
   "ENTG": {
    "price": 153.67,
    "stop": 129.1,
    "sma50": 147.87,
    "time": "morning",
-   "now": 167.4,
-   "since": 8.93
+   "now": 166.83,
+   "since": 8.56
   },
   "BNY": {
    "price": 150.37,
    "stop": 143.09,
    "sma50": 146.61,
    "time": "morning",
-   "now": 148.82,
-   "since": -1.03
+   "now": 148.56,
+   "since": -1.2
   },
   "CSCO": {
    "price": 111.14,
    "stop": 102.58,
    "sma50": 104.65,
    "time": "11am",
-   "now": 111.14,
-   "since": 0.0
+   "now": 110.05,
+   "since": -0.98
   },
   "SNX": {
    "price": 246.2,
    "stop": 224.13,
    "sma50": 245.97,
    "time": "11am",
-   "now": 246.2,
-   "since": 0.0
+   "now": 244.46,
+   "since": -0.71
   },
   "APH": {
    "price": 83.63,
    "stop": 75.22,
    "sma50": 80.29,
    "time": "11am",
-   "now": 83.63,
-   "since": 0.0
+   "now": 83.32,
+   "since": -0.37
   },
   "OKE": {
    "price": 91.35,
    "stop": 87.21,
    "sma50": 89.33,
    "time": "11am",
-   "now": 91.35,
-   "since": 0.0
+   "now": 90.93,
+   "since": -0.46
   },
   "WCC": {
    "price": 339.52,
    "stop": 306.92,
    "sma50": 335.97,
    "time": "11am",
-   "now": 339.52,
-   "since": 0.0
+   "now": 335.81,
+   "since": -1.09
   },
   "NUE": {
    "price": 262.73,
    "stop": 244.56,
    "sma50": 254.74,
    "time": "11am",
-   "now": 262.73,
-   "since": 0.0
+   "now": 261.92,
+   "since": -0.31
   },
   "PLTR": {
    "price": 184.12,
    "stop": 165.55,
    "sma50": 182.04,
    "time": "11am",
-   "now": 184.12,
+   "now": 182.96,
+   "since": -0.63
+  },
+  "OKTA": {
+   "price": 236.18,
+   "stop": 201.51,
+   "sma50": 203.1,
+   "time": "1pm",
+   "now": 236.18,
+   "since": 0.0
+  },
+  "ANET": {
+   "price": 201.85,
+   "stop": 175.01,
+   "sma50": 189.47,
+   "time": "1pm",
+   "now": 201.85,
    "since": 0.0
   }
  },
- "cancelled": [],
+ "cancelled": [
+  "SNX",
+  "WCC"
+ ],
  "sell_alerts": []
 }
