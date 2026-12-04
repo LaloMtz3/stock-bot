@@ -6,58 +6,61 @@
    "stop": 145.36,
    "sma50": 148.27,
    "time": "morning",
-   "now": 170.78,
-   "since": 0.0
+   "now": 159.35,
+   "since": -6.69
   },
   "ATI": {
    "price": 201.75,
    "stop": 181.27,
    "sma50": 181.56,
    "time": "morning",
-   "now": 201.75,
-   "since": 0.0
+   "now": 202.29,
+   "since": 0.27
   },
   "CSCO": {
    "price": 109.06,
    "stop": 100.47,
    "sma50": 104.61,
    "time": "morning",
-   "now": 109.06,
-   "since": 0.0
+   "now": 109.46,
+   "since": 0.37
   },
   "ANET": {
    "price": 201.15,
    "stop": 174.31,
    "sma50": 189.46,
    "time": "morning",
-   "now": 201.15,
-   "since": 0.0
+   "now": 196.05,
+   "since": -2.54
   },
   "TXN": {
    "price": 294.63,
    "stop": 259.09,
    "sma50": 288.32,
    "time": "morning",
-   "now": 294.63,
-   "since": 0.0
+   "now": 282.19,
+   "since": -4.22
   },
   "OKTA": {
    "price": 232.17,
    "stop": 197.5,
    "sma50": 203.02,
    "time": "morning",
-   "now": 232.17,
-   "since": 0.0
+   "now": 228.41,
+   "since": -1.62
   },
   "APH": {
    "price": 82.08,
    "stop": 73.64,
    "sma50": 80.26,
    "time": "morning",
-   "now": 82.08,
-   "since": 0.0
+   "now": 79.33,
+   "since": -3.35
   }
  },
- "cancelled": [],
+ "cancelled": [
+  "TXN",
+  "APH"
+ ],
  "sell_alerts": []
 }
