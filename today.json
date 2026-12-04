@@ -1,106 +1,63 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "buys": {
-  "ATI": {
-   "price": 197.19,
-   "stop": 175.47,
-   "sma50": 181.2,
-   "time": "morning",
-   "now": 203.18,
-   "since": 3.04
-  },
   "ENTG": {
-   "price": 153.67,
-   "stop": 129.1,
-   "sma50": 147.87,
+   "price": 170.78,
+   "stop": 145.36,
+   "sma50": 148.27,
    "time": "morning",
-   "now": 169.37,
-   "since": 10.22
+   "now": 170.78,
+   "since": 0.0
   },
-  "BNY": {
-   "price": 150.37,
-   "stop": 143.09,
-   "sma50": 146.61,
+  "ATI": {
+   "price": 201.75,
+   "stop": 181.27,
+   "sma50": 181.56,
    "time": "morning",
-   "now": 147.88,
-   "since": -1.66
+   "now": 201.75,
+   "since": 0.0
   },
   "CSCO": {
-   "price": 111.14,
-   "stop": 102.58,
-   "sma50": 104.65,
-   "time": "11am",
-   "now": 109.94,
-   "since": -1.08
-  },
-  "SNX": {
-   "price": 246.2,
-   "stop": 224.13,
-   "sma50": 245.97,
-   "time": "11am",
-   "now": 243.5,
-   "since": -1.1
-  },
-  "APH": {
-   "price": 83.63,
-   "stop": 75.22,
-   "sma50": 80.29,
-   "time": "11am",
-   "now": 82.34,
-   "since": -1.54
-  },
-  "OKE": {
-   "price": 91.35,
-   "stop": 87.21,
-   "sma50": 89.33,
-   "time": "11am",
-   "now": 90.71,
-   "since": -0.7
-  },
-  "WCC": {
-   "price": 339.52,
-   "stop": 306.92,
-   "sma50": 335.97,
-   "time": "11am",
-   "now": 335.56,
-   "since": -1.17
-  },
-  "NUE": {
-   "price": 262.73,
-   "stop": 244.56,
-   "sma50": 254.74,
-   "time": "11am",
-   "now": 262.04,
-   "since": -0.26
-  },
-  "PLTR": {
-   "price": 184.12,
-   "stop": 165.55,
-   "sma50": 182.04,
-   "time": "11am",
-   "now": 182.87,
-   "since": -0.68
-  },
-  "OKTA": {
-   "price": 236.18,
-   "stop": 201.51,
-   "sma50": 203.1,
-   "time": "1pm",
-   "now": 234.3,
-   "since": -0.8
+   "price": 109.06,
+   "stop": 100.47,
+   "sma50": 104.61,
+   "time": "morning",
+   "now": 109.06,
+   "since": 0.0
   },
   "ANET": {
-   "price": 201.85,
-   "stop": 175.01,
-   "sma50": 189.47,
-   "time": "1pm",
-   "now": 202.73,
-   "since": 0.44
+   "price": 201.15,
+   "stop": 174.31,
+   "sma50": 189.46,
+   "time": "morning",
+   "now": 201.15,
+   "since": 0.0
+  },
+  "TXN": {
+   "price": 294.63,
+   "stop": 259.09,
+   "sma50": 288.32,
+   "time": "morning",
+   "now": 294.63,
+   "since": 0.0
+  },
+  "OKTA": {
+   "price": 232.17,
+   "stop": 197.5,
+   "sma50": 203.02,
+   "time": "morning",
+   "now": 232.17,
+   "since": 0.0
+  },
+  "APH": {
+   "price": 82.08,
+   "stop": 73.64,
+   "sma50": 80.26,
+   "time": "morning",
+   "now": 82.08,
+   "since": 0.0
   }
  },
- "cancelled": [
-  "SNX",
-  "WCC"
- ],
+ "cancelled": [],
  "sell_alerts": []
 }
