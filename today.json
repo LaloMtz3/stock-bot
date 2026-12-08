@@ -8,6 +8,22 @@
    "time": "morning",
    "now": 197.75,
    "since": 0.0
+  },
+  "ANET": {
+   "price": 191.2,
+   "stop": 165.66,
+   "sma50": 188.96,
+   "time": "10pm",
+   "now": 191.2,
+   "since": 0.0
+  },
+  "ENTG": {
+   "price": 152.73,
+   "stop": 127.28,
+   "sma50": 148.5,
+   "time": "10pm",
+   "now": 152.73,
+   "since": 0.0
   }
  },
  "cancelled": [],
