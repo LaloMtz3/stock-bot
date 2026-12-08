@@ -1,20 +1,44 @@
 {
  "date": "2026-12-08",
  "buys": {
-  "ANET": {
-   "price": 191.2,
-   "stop": 165.66,
-   "sma50": 188.96,
+  "ATI": {
+   "price": 203.75,
+   "stop": 184.99,
+   "sma50": 182.58,
    "time": "morning",
-   "now": 191.2,
+   "now": 203.75,
    "since": 0.0
   },
-  "ATI": {
-   "price": 197.75,
-   "stop": 178.77,
-   "sma50": 182.12,
+  "OKTA": {
+   "price": 223.47,
+   "stop": 184.57,
+   "sma50": 204.15,
    "time": "morning",
-   "now": 197.75,
+   "now": 223.47,
+   "since": 0.0
+  },
+  "BTSG": {
+   "price": 69.79,
+   "stop": 64.64,
+   "sma50": 64.72,
+   "time": "morning",
+   "now": 69.79,
+   "since": 0.0
+  },
+  "SN": {
+   "price": 254.95,
+   "stop": 233.62,
+   "sma50": 211.93,
+   "time": "morning",
+   "now": 254.95,
+   "since": 0.0
+  },
+  "RGLD": {
+   "price": 264.06,
+   "stop": 244.77,
+   "sma50": 243.58,
+   "time": "morning",
+   "now": 264.06,
    "since": 0.0
   }
  },
