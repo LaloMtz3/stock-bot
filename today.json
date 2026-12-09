@@ -6,39 +6,55 @@
    "stop": 184.99,
    "sma50": 182.58,
    "time": "morning",
-   "now": 203.75,
-   "since": 0.0
+   "now": 197.75,
+   "since": -2.94
   },
   "OKTA": {
    "price": 223.47,
    "stop": 184.57,
    "sma50": 204.15,
    "time": "morning",
-   "now": 223.47,
-   "since": 0.0
+   "now": 208.74,
+   "since": -6.59
   },
   "BTSG": {
    "price": 69.79,
    "stop": 64.64,
    "sma50": 64.72,
    "time": "morning",
-   "now": 69.79,
-   "since": 0.0
+   "now": 67.93,
+   "since": -2.67
   },
   "SN": {
    "price": 254.95,
    "stop": 233.62,
    "sma50": 211.93,
    "time": "morning",
-   "now": 254.95,
-   "since": 0.0
+   "now": 264.23,
+   "since": 3.64
   },
   "RGLD": {
    "price": 264.06,
    "stop": 244.77,
    "sma50": 243.58,
    "time": "morning",
-   "now": 264.06,
+   "now": 264.49,
+   "since": 0.16
+  },
+  "ANET": {
+   "price": 191.2,
+   "stop": 165.66,
+   "sma50": 188.96,
+   "time": "7pm",
+   "now": 191.2,
+   "since": 0.0
+  },
+  "NEM": {
+   "price": 112.52,
+   "stop": 102.77,
+   "sma50": 112.13,
+   "time": "7pm",
+   "now": 112.52,
    "since": 0.0
   }
  },
