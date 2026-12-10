@@ -6,47 +6,63 @@
    "stop": 184.9,
    "sma50": 182.58,
    "time": "morning",
-   "now": 203.75,
-   "since": 0.0
+   "now": 210.19,
+   "since": 3.16
   },
   "OKTA": {
    "price": 223.47,
    "stop": 184.57,
    "sma50": 204.15,
    "time": "morning",
-   "now": 223.47,
-   "since": 0.0
+   "now": 208.56,
+   "since": -6.67
   },
   "SN": {
    "price": 254.95,
    "stop": 233.49,
    "sma50": 211.93,
    "time": "morning",
-   "now": 254.95,
-   "since": 0.0
+   "now": 248.93,
+   "since": -2.36
   },
   "RGLD": {
    "price": 264.06,
    "stop": 244.77,
    "sma50": 243.58,
    "time": "morning",
-   "now": 264.06,
-   "since": 0.0
+   "now": 271.24,
+   "since": 2.72
   },
   "BTSG": {
    "price": 69.79,
    "stop": 64.64,
    "sma50": 64.72,
    "time": "morning",
-   "now": 69.79,
-   "since": 0.0
+   "now": 67.92,
+   "since": -2.68
   },
   "JAZZ": {
    "price": 252.46,
    "stop": 235.24,
    "sma50": 230.61,
    "time": "morning",
-   "now": 252.46,
+   "now": 255.33,
+   "since": 1.14
+  },
+  "NEM": {
+   "price": 114.58,
+   "stop": 105.69,
+   "sma50": 112.0,
+   "time": "11pm",
+   "now": 114.58,
+   "since": 0.0
+  },
+  "QLYS": {
+   "price": 242.1,
+   "stop": 210.93,
+   "sma50": 202.82,
+   "time": "11pm",
+   "now": 242.1,
    "since": 0.0
   }
  },
