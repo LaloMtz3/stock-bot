@@ -1,9 +1,9 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "buys": {
   "ATI": {
    "price": 203.75,
-   "stop": 184.99,
+   "stop": 184.9,
    "sma50": 182.58,
    "time": "morning",
    "now": 203.75,
@@ -17,17 +17,9 @@
    "now": 223.47,
    "since": 0.0
   },
-  "BTSG": {
-   "price": 69.79,
-   "stop": 64.64,
-   "sma50": 64.72,
-   "time": "morning",
-   "now": 69.79,
-   "since": 0.0
-  },
   "SN": {
    "price": 254.95,
-   "stop": 233.62,
+   "stop": 233.49,
    "sma50": 211.93,
    "time": "morning",
    "now": 254.95,
@@ -41,25 +33,23 @@
    "now": 264.06,
    "since": 0.0
   },
-  "ANET": {
-   "price": 191.2,
-   "stop": 165.66,
-   "sma50": 188.96,
-   "time": "7pm",
-   "now": 193.62,
-   "since": 1.27
+  "BTSG": {
+   "price": 69.79,
+   "stop": 64.64,
+   "sma50": 64.72,
+   "time": "morning",
+   "now": 69.79,
+   "since": 0.0
   },
-  "NEM": {
-   "price": 112.52,
-   "stop": 102.77,
-   "sma50": 112.13,
-   "time": "7pm",
-   "now": 111.36,
-   "since": -1.03
+  "JAZZ": {
+   "price": 252.46,
+   "stop": 235.24,
+   "sma50": 230.61,
+   "time": "morning",
+   "now": 252.46,
+   "since": 0.0
   }
  },
- "cancelled": [
-  "NEM"
- ],
+ "cancelled": [],
  "sell_alerts": []
 }

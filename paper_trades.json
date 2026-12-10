@@ -703,17 +703,6 @@
    "last_checked": "2026-12-08",
    "now": 264.06,
    "tier": "high"
-  },
-  {
-   "ticker": "NEM",
-   "kind": "midday",
-   "entry_date": "2026-12-07",
-   "entry": 112.52,
-   "stop": 102.77,
-   "peak": 112.52,
-   "last_checked": "2026-12-07",
-   "now": 111.36,
-   "tier": "high"
   }
  ],
  "closed": [
@@ -1976,15 +1965,30 @@
    "exit": 147.31,
    "ret": -5.11,
    "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "NEM",
+   "kind": "midday",
+   "entry_date": "2026-12-07",
+   "entry": 112.52,
+   "stop": 102.77,
+   "peak": 112.52,
+   "last_checked": "2026-12-07",
+   "now": 111.36,
+   "tier": "high",
+   "exit_date": "2026-12-08",
+   "exit": 111.36,
+   "ret": -1.03,
+   "reason": "below 50-day avg"
   }
  ],
  "summary": {
-  "open": 65,
-  "closed": 84,
+  "open": 64,
+  "closed": 85,
   "win_rate": 1.2,
-  "avg_ret": -4.68,
+  "avg_ret": -4.64,
   "avg_win": 5.47,
-  "avg_loss": -4.8,
+  "avg_loss": -4.76,
   "morning": {
    "closed": 20,
    "win_rate": 5.0,
@@ -1993,11 +1997,11 @@
    "avg_loss": -5.95
   },
   "midday": {
-   "closed": 64,
+   "closed": 65,
    "win_rate": 0.0,
-   "avg_ret": -4.46,
+   "avg_ret": -4.41,
    "avg_win": null,
-   "avg_loss": -4.46
+   "avg_loss": -4.41
   }
  }
 }
