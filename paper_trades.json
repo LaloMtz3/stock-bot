@@ -7,8 +7,8 @@
    "entry": 58.34,
    "stop": 55.66,
    "peak": 61.439998626708984,
-   "last_checked": "2026-12-08",
-   "now": 60.84,
+   "last_checked": "2026-12-10",
+   "now": 59.73,
    "tier": "high"
   },
   {
@@ -18,8 +18,8 @@
    "entry": 29.09,
    "stop": 27.73,
    "peak": 30.40999984741211,
-   "last_checked": "2026-12-08",
-   "now": 29.74,
+   "last_checked": "2026-12-10",
+   "now": 29.11,
    "tier": "high"
   },
   {
@@ -29,8 +29,8 @@
    "entry": 365.2,
    "stop": 351.85,
    "peak": 381.2799987792969,
-   "last_checked": "2026-12-08",
-   "now": 372.12,
+   "last_checked": "2026-12-10",
+   "now": 366.34,
    "tier": "high"
   },
   {
@@ -40,8 +40,8 @@
    "entry": 307.21,
    "stop": 289.53,
    "peak": 337.4200134277344,
-   "last_checked": "2026-12-08",
-   "now": 327.25,
+   "last_checked": "2026-12-10",
+   "now": 321.97,
    "tier": "high"
   },
   {
@@ -51,19 +51,8 @@
    "entry": 340.03,
    "stop": 313.75,
    "peak": 388.739990234375,
-   "last_checked": "2026-12-08",
-   "now": 383.82,
-   "tier": "high"
-  },
-  {
-   "ticker": "TRU",
-   "kind": "midday",
-   "entry_date": "2026-11-03",
-   "entry": 78.47,
-   "stop": 70.59,
-   "peak": 83.11000061035156,
-   "last_checked": "2026-12-08",
-   "now": 76.24,
+   "last_checked": "2026-12-10",
+   "now": 373.58,
    "tier": "high"
   },
   {
@@ -73,19 +62,8 @@
    "entry": 20.35,
    "stop": 19.35,
    "peak": 22.270000457763672,
-   "last_checked": "2026-12-08",
-   "now": 22.02,
-   "tier": "high"
-  },
-  {
-   "ticker": "AFG",
-   "kind": "midday",
-   "entry_date": "2026-11-04",
-   "entry": 154.15,
-   "stop": 148.43,
-   "peak": 161.19000244140625,
-   "last_checked": "2026-12-08",
-   "now": 152.11,
+   "last_checked": "2026-12-10",
+   "now": 21.81,
    "tier": "high"
   },
   {
@@ -95,8 +73,8 @@
    "entry": 119.37,
    "stop": 114.47,
    "peak": 121.87999725341797,
-   "last_checked": "2026-12-08",
-   "now": 118.89,
+   "last_checked": "2026-12-10",
+   "now": 118.77,
    "tier": "high"
   },
   {
@@ -106,8 +84,8 @@
    "entry": 101.01,
    "stop": 100.16,
    "peak": 102.33999633789062,
-   "last_checked": "2026-12-08",
-   "now": 102.08,
+   "last_checked": "2026-12-10",
+   "now": 102.05,
    "tier": "high"
   },
   {
@@ -117,19 +95,8 @@
    "entry": 32.9,
    "stop": 31.58,
    "peak": 33.52000045776367,
-   "last_checked": "2026-12-08",
-   "now": 32.98,
-   "tier": "high"
-  },
-  {
-   "ticker": "EVRG",
-   "kind": "midday",
-   "entry_date": "2026-11-10",
-   "entry": 87.41,
-   "stop": 84.18,
-   "peak": 88.77999877929688,
-   "last_checked": "2026-12-08",
-   "now": 85.46,
+   "last_checked": "2026-12-10",
+   "now": 32.9,
    "tier": "high"
   },
   {
@@ -139,8 +106,8 @@
    "entry": 122.36,
    "stop": 113.27,
    "peak": 127.94000244140625,
-   "last_checked": "2026-12-08",
-   "now": 125.73,
+   "last_checked": "2026-12-10",
+   "now": 124.96,
    "tier": "high"
   },
   {
@@ -150,8 +117,8 @@
    "entry": 242.95,
    "stop": 226.78,
    "peak": 258.6099853515625,
-   "last_checked": "2026-12-08",
-   "now": 255.33,
+   "last_checked": "2026-12-10",
+   "now": 247.67,
    "tier": "high"
   },
   {
@@ -161,8 +128,8 @@
    "entry": 87.93,
    "stop": 82.62,
    "peak": 94.91999816894531,
-   "last_checked": "2026-12-08",
-   "now": 94.74,
+   "last_checked": "2026-12-10",
+   "now": 91.79,
    "tier": "high"
   },
   {
@@ -172,8 +139,8 @@
    "entry": 212.01,
    "stop": 209.93,
    "peak": 213.63999938964844,
-   "last_checked": "2026-12-08",
-   "now": 213.17,
+   "last_checked": "2026-12-10",
+   "now": 213.2,
    "tier": "high"
   },
   {
@@ -182,9 +149,9 @@
    "entry_date": "2026-11-17",
    "entry": 58.98,
    "stop": 58.25,
-   "peak": 59.34000015258789,
-   "last_checked": "2026-12-08",
-   "now": 59.46,
+   "peak": 59.459999084472656,
+   "last_checked": "2026-12-10",
+   "now": 59.36,
    "tier": "high"
   },
   {
@@ -194,8 +161,8 @@
    "entry": 51.17,
    "stop": 49.39,
    "peak": 52.09000015258789,
-   "last_checked": "2026-12-08",
-   "now": 51.52,
+   "last_checked": "2026-12-10",
+   "now": 50.98,
    "tier": "high"
   },
   {
@@ -205,8 +172,8 @@
    "entry": 223.02,
    "stop": 205.34,
    "peak": 264.2300109863281,
-   "last_checked": "2026-12-08",
-   "now": 248.93,
+   "last_checked": "2026-12-10",
+   "now": 246.83,
    "tier": "high"
   },
   {
@@ -216,19 +183,8 @@
    "entry": 51.7,
    "stop": 45.66,
    "peak": 54.58000183105469,
-   "last_checked": "2026-12-08",
-   "now": 53.45,
-   "tier": "high"
-  },
-  {
-   "ticker": "CRL",
-   "kind": "midday",
-   "entry_date": "2026-11-23",
-   "entry": 338.26,
-   "stop": 304.41,
-   "peak": 363.489990234375,
-   "last_checked": "2026-12-08",
-   "now": 341.34,
+   "last_checked": "2026-12-10",
+   "now": 51.45,
    "tier": "high"
   },
   {
@@ -238,19 +194,8 @@
    "entry": 344.42,
    "stop": 321.09,
    "peak": 362.17999267578125,
-   "last_checked": "2026-12-08",
-   "now": 360.8,
-   "tier": "high"
-  },
-  {
-   "ticker": "AIZ",
-   "kind": "midday",
-   "entry_date": "2026-11-24",
-   "entry": 322.64,
-   "stop": 309.81,
-   "peak": 328.17999267578125,
-   "last_checked": "2026-12-08",
-   "now": 313.22,
+   "last_checked": "2026-12-10",
+   "now": 351.4,
    "tier": "high"
   },
   {
@@ -260,8 +205,8 @@
    "entry": 32.15,
    "stop": 30.3,
    "peak": 33.599998474121094,
-   "last_checked": "2026-12-08",
-   "now": 32.34,
+   "last_checked": "2026-12-10",
+   "now": 32.25,
    "tier": "high"
   },
   {
@@ -271,8 +216,8 @@
    "entry": 265.61,
    "stop": 254.73,
    "peak": 271.6199951171875,
-   "last_checked": "2026-12-08",
-   "now": 269.91,
+   "last_checked": "2026-12-10",
+   "now": 265.94,
    "tier": "high"
   },
   {
@@ -282,8 +227,8 @@
    "entry": 56.83,
    "stop": 52.79,
    "peak": 60.66999816894531,
-   "last_checked": "2026-12-08",
-   "now": 59.09,
+   "last_checked": "2026-12-10",
+   "now": 57.79,
    "tier": "high"
   },
   {
@@ -293,8 +238,8 @@
    "entry": 25.79,
    "stop": 24.87,
    "peak": 26.049999237060547,
-   "last_checked": "2026-12-08",
-   "now": 25.15,
+   "last_checked": "2026-12-10",
+   "now": 25.0,
    "tier": "high"
   },
   {
@@ -303,9 +248,9 @@
    "entry_date": "2026-11-24",
    "entry": 310.79,
    "stop": 297.92,
-   "peak": 321.7099914550781,
-   "last_checked": "2026-12-08",
-   "now": 321.89,
+   "peak": 321.8900146484375,
+   "last_checked": "2026-12-10",
+   "now": 316.38,
    "tier": "high"
   },
   {
@@ -314,20 +259,9 @@
    "entry_date": "2026-11-24",
    "entry": 376.11,
    "stop": 360.82,
-   "peak": 384.3299865722656,
-   "last_checked": "2026-12-08",
-   "now": 386.38,
-   "tier": "high"
-  },
-  {
-   "ticker": "LIN",
-   "kind": "midday",
-   "entry_date": "2026-11-25",
-   "entry": 524.61,
-   "stop": 505.02,
-   "peak": 532.6099853515625,
-   "last_checked": "2026-12-08",
-   "now": 519.96,
+   "peak": 386.3800048828125,
+   "last_checked": "2026-12-10",
+   "now": 378.08,
    "tier": "high"
   },
   {
@@ -337,19 +271,8 @@
    "entry": 113.31,
    "stop": 108.5,
    "peak": 114.2699966430664,
-   "last_checked": "2026-12-08",
-   "now": 112.03,
-   "tier": "high"
-  },
-  {
-   "ticker": "WRB",
-   "kind": "midday",
-   "entry_date": "2026-11-25",
-   "entry": 79.34,
-   "stop": 76.26,
-   "peak": 79.34,
-   "last_checked": "2026-12-08",
-   "now": 76.5,
+   "last_checked": "2026-12-10",
+   "now": 111.66,
    "tier": "high"
   },
   {
@@ -359,8 +282,8 @@
    "entry": 168.1,
    "stop": 147.92,
    "peak": 191.3699951171875,
-   "last_checked": "2026-12-08",
-   "now": 174.53,
+   "last_checked": "2026-12-10",
+   "now": 178.24,
    "tier": "high"
   },
   {
@@ -370,8 +293,8 @@
    "entry": 1086.81,
    "stop": 1050.95,
    "peak": 1105.0400390625,
-   "last_checked": "2026-12-08",
-   "now": 1081.25,
+   "last_checked": "2026-12-10",
+   "now": 1066.32,
    "tier": "high"
   },
   {
@@ -381,8 +304,8 @@
    "entry": 67.81,
    "stop": 65.11,
    "peak": 67.81,
-   "last_checked": "2026-12-08",
-   "now": 66.5,
+   "last_checked": "2026-12-10",
+   "now": 65.34,
    "tier": "high"
   },
   {
@@ -392,30 +315,8 @@
    "entry": 161.39,
    "stop": 155.58,
    "peak": 161.77999877929688,
-   "last_checked": "2026-12-08",
-   "now": 159.76,
-   "tier": "high"
-  },
-  {
-   "ticker": "TRV",
-   "kind": "midday",
-   "entry_date": "2026-11-25",
-   "entry": 406.86,
-   "stop": 389.72,
-   "peak": 408.7300109863281,
-   "last_checked": "2026-12-08",
-   "now": 406.16,
-   "tier": "high"
-  },
-  {
-   "ticker": "APD",
-   "kind": "morning",
-   "entry_date": "2026-11-25",
-   "entry": 314.26,
-   "stop": 300.72,
-   "peak": 323.6300048828125,
-   "last_checked": "2026-12-08",
-   "now": 309.02,
+   "last_checked": "2026-12-10",
+   "now": 157.63,
    "tier": "high"
   },
   {
@@ -425,8 +326,8 @@
    "entry": 76.28,
    "stop": 72.98,
    "peak": 79.27999877929688,
-   "last_checked": "2026-12-08",
-   "now": 78.56,
+   "last_checked": "2026-12-10",
+   "now": 77.32,
    "tier": "high"
   },
   {
@@ -436,41 +337,8 @@
    "entry": 337.98,
    "stop": 325.16,
    "peak": 338.20001220703125,
-   "last_checked": "2026-12-08",
-   "now": 335.93,
-   "tier": "high"
-  },
-  {
-   "ticker": "AAPL",
-   "kind": "morning",
-   "entry_date": "2026-11-25",
-   "entry": 355.58,
-   "stop": 339.53,
-   "peak": 358.5400085449219,
-   "last_checked": "2026-12-08",
-   "now": 352.27,
-   "tier": "high"
-  },
-  {
-   "ticker": "PPG",
-   "kind": "midday",
-   "entry_date": "2026-11-25",
-   "entry": 124.61,
-   "stop": 118.14,
-   "peak": 125.44000244140625,
-   "last_checked": "2026-12-08",
-   "now": 123.14,
-   "tier": "high"
-  },
-  {
-   "ticker": "CUBE",
-   "kind": "midday",
-   "entry_date": "2026-11-25",
-   "entry": 45.47,
-   "stop": 43.9,
-   "peak": 45.650001525878906,
-   "last_checked": "2026-12-08",
-   "now": 44.32,
+   "last_checked": "2026-12-10",
+   "now": 330.53,
    "tier": "high"
   },
   {
@@ -480,8 +348,8 @@
    "entry": 227.65,
    "stop": 218.14,
    "peak": 228.5800018310547,
-   "last_checked": "2026-12-08",
-   "now": 224.02,
+   "last_checked": "2026-12-10",
+   "now": 220.3,
    "tier": "high"
   },
   {
@@ -491,8 +359,8 @@
    "entry": 254.16,
    "stop": 245.15,
    "peak": 254.16,
-   "last_checked": "2026-12-08",
-   "now": 249.45,
+   "last_checked": "2026-12-10",
+   "now": 246.58,
    "tier": "high"
   },
   {
@@ -502,19 +370,8 @@
    "entry": 25.07,
    "stop": 23.85,
    "peak": 26.040000915527344,
-   "last_checked": "2026-12-08",
-   "now": 25.66,
-   "tier": "high"
-  },
-  {
-   "ticker": "FAST",
-   "kind": "midday",
-   "entry_date": "2026-11-27",
-   "entry": 53.41,
-   "stop": 50.79,
-   "peak": 54.33000183105469,
-   "last_checked": "2026-12-08",
-   "now": 53.44,
+   "last_checked": "2026-12-10",
+   "now": 25.28,
    "tier": "high"
   },
   {
@@ -524,8 +381,8 @@
    "entry": 36.7,
    "stop": 34.78,
    "peak": 39.18000030517578,
-   "last_checked": "2026-12-08",
-   "now": 39.01,
+   "last_checked": "2026-12-10",
+   "now": 37.08,
    "tier": "high"
   },
   {
@@ -535,19 +392,8 @@
    "entry": 369.94,
    "stop": 354.28,
    "peak": 375.1600036621094,
-   "last_checked": "2026-12-08",
-   "now": 371.97,
-   "tier": "high"
-  },
-  {
-   "ticker": "NSC",
-   "kind": "midday",
-   "entry_date": "2026-11-27",
-   "entry": 327.4,
-   "stop": 312.0,
-   "peak": 338.9100036621094,
-   "last_checked": "2026-12-08",
-   "now": 329.77,
+   "last_checked": "2026-12-10",
+   "now": 365.64,
    "tier": "high"
   },
   {
@@ -557,8 +403,8 @@
    "entry": 1431.87,
    "stop": 1363.57,
    "peak": 1480.6400146484375,
-   "last_checked": "2026-12-08",
-   "now": 1462.24,
+   "last_checked": "2026-12-10",
+   "now": 1428.65,
    "tier": "high"
   },
   {
@@ -568,8 +414,8 @@
    "entry": 64.92,
    "stop": 59.54,
    "peak": 69.87999725341797,
-   "last_checked": "2026-12-08",
-   "now": 67.92,
+   "last_checked": "2026-12-10",
+   "now": 68.06,
    "tier": "high"
   },
   {
@@ -579,8 +425,8 @@
    "entry": 206.33,
    "stop": 174.34,
    "peak": 251.35000610351562,
-   "last_checked": "2026-12-08",
-   "now": 242.1,
+   "last_checked": "2026-12-10",
+   "now": 228.33,
    "tier": "high"
   },
   {
@@ -590,19 +436,8 @@
    "entry": 253.36,
    "stop": 240.33,
    "peak": 262.80999755859375,
-   "last_checked": "2026-12-08",
-   "now": 256.68,
-   "tier": "high"
-  },
-  {
-   "ticker": "THG",
-   "kind": "midday",
-   "entry_date": "2026-11-27",
-   "entry": 246.93,
-   "stop": 238.09,
-   "peak": 246.93,
-   "last_checked": "2026-12-08",
-   "now": 239.59,
+   "last_checked": "2026-12-10",
+   "now": 248.5,
    "tier": "high"
   },
   {
@@ -612,8 +447,8 @@
    "entry": 217.24,
    "stop": 201.96,
    "peak": 229.52999877929688,
-   "last_checked": "2026-12-08",
-   "now": 224.81,
+   "last_checked": "2026-12-10",
+   "now": 215.37,
    "tier": "high"
   },
   {
@@ -622,9 +457,9 @@
    "entry_date": "2026-11-27",
    "entry": 181.4,
    "stop": 158.36,
-   "peak": 203.75,
-   "last_checked": "2026-12-08",
-   "now": 210.19,
+   "peak": 210.19000244140625,
+   "last_checked": "2026-12-10",
+   "now": 199.59,
    "tier": "high"
   },
   {
@@ -634,8 +469,8 @@
    "entry": 423.13,
    "stop": 380.9,
    "peak": 431.75,
-   "last_checked": "2026-12-08",
-   "now": 424.0,
+   "last_checked": "2026-12-10",
+   "now": 425.25,
    "tier": "high"
   },
   {
@@ -644,9 +479,9 @@
    "entry_date": "2026-12-03",
    "entry": 111.14,
    "stop": 102.58,
-   "peak": 117.01000213623047,
-   "last_checked": "2026-12-08",
-   "now": 120.57,
+   "peak": 120.56999969482422,
+   "last_checked": "2026-12-10",
+   "now": 116.08,
    "tier": "high"
   },
   {
@@ -656,41 +491,8 @@
    "entry": 91.35,
    "stop": 87.21,
    "peak": 93.58999633789062,
-   "last_checked": "2026-12-08",
-   "now": 93.21,
-   "tier": "high"
-  },
-  {
-   "ticker": "NUE",
-   "kind": "midday",
-   "entry_date": "2026-12-03",
-   "entry": 262.73,
-   "stop": 244.56,
-   "peak": 274.1600036621094,
-   "last_checked": "2026-12-08",
-   "now": 266.22,
-   "tier": "high"
-  },
-  {
-   "ticker": "OKTA",
-   "kind": "midday",
-   "entry_date": "2026-12-03",
-   "entry": 236.18,
-   "stop": 201.51,
-   "peak": 236.18,
-   "last_checked": "2026-12-08",
-   "now": 208.56,
-   "tier": "high"
-  },
-  {
-   "ticker": "ANET",
-   "kind": "midday",
-   "entry_date": "2026-12-03",
-   "entry": 201.85,
-   "stop": 175.01,
-   "peak": 201.85,
-   "last_checked": "2026-12-08",
-   "now": 195.0,
+   "last_checked": "2026-12-10",
+   "now": 92.15,
    "tier": "high"
   },
   {
@@ -699,20 +501,9 @@
    "entry_date": "2026-12-08",
    "entry": 264.06,
    "stop": 244.77,
-   "peak": 264.06,
-   "last_checked": "2026-12-08",
-   "now": 271.24,
-   "tier": "high"
-  },
-  {
-   "ticker": "NEM",
-   "kind": "midday",
-   "entry_date": "2026-12-09",
-   "entry": 114.58,
-   "stop": 105.69,
-   "peak": 114.58,
-   "last_checked": "2026-12-09",
-   "now": 114.58,
+   "peak": 271.239990234375,
+   "last_checked": "2026-12-10",
+   "now": 261.61,
    "tier": "high"
   }
  ],
@@ -1991,28 +1782,313 @@
    "exit": 111.36,
    "ret": -1.03,
    "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "TRU",
+   "kind": "midday",
+   "entry_date": "2026-11-03",
+   "entry": 78.47,
+   "stop": 70.59,
+   "peak": 83.11000061035156,
+   "last_checked": "2026-12-08",
+   "now": 76.24,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 73.61,
+   "ret": -6.19,
+   "reason": "trailing exit"
+  },
+  {
+   "ticker": "AFG",
+   "kind": "midday",
+   "entry_date": "2026-11-04",
+   "entry": 154.15,
+   "stop": 148.43,
+   "peak": 161.19000244140625,
+   "last_checked": "2026-12-08",
+   "now": 152.11,
+   "tier": "high",
+   "exit_date": "2026-12-09",
+   "exit": 152.11,
+   "ret": -1.32,
+   "reason": "trailing exit"
+  },
+  {
+   "ticker": "EVRG",
+   "kind": "midday",
+   "entry_date": "2026-11-10",
+   "entry": 87.41,
+   "stop": 84.18,
+   "peak": 88.77999877929688,
+   "last_checked": "2026-12-08",
+   "now": 85.46,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 83.56,
+   "ret": -4.4,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "CRL",
+   "kind": "midday",
+   "entry_date": "2026-11-23",
+   "entry": 338.26,
+   "stop": 304.41,
+   "peak": 363.489990234375,
+   "last_checked": "2026-12-08",
+   "now": 341.34,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 327.65,
+   "ret": -3.14,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "AIZ",
+   "kind": "midday",
+   "entry_date": "2026-11-24",
+   "entry": 322.64,
+   "stop": 309.81,
+   "peak": 328.17999267578125,
+   "last_checked": "2026-12-08",
+   "now": 313.22,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 305.79,
+   "ret": -5.22,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "LIN",
+   "kind": "midday",
+   "entry_date": "2026-11-25",
+   "entry": 524.61,
+   "stop": 505.02,
+   "peak": 532.6099853515625,
+   "last_checked": "2026-12-08",
+   "now": 519.96,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 507.98,
+   "ret": -3.17,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "WRB",
+   "kind": "midday",
+   "entry_date": "2026-11-25",
+   "entry": 79.34,
+   "stop": 76.26,
+   "peak": 79.34,
+   "last_checked": "2026-12-08",
+   "now": 76.5,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 75.64,
+   "ret": -4.66,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "TRV",
+   "kind": "midday",
+   "entry_date": "2026-11-25",
+   "entry": 406.86,
+   "stop": 389.72,
+   "peak": 408.7300109863281,
+   "last_checked": "2026-12-08",
+   "now": 406.16,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 390.8,
+   "ret": -3.95,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "APD",
+   "kind": "morning",
+   "entry_date": "2026-11-25",
+   "entry": 314.26,
+   "stop": 300.72,
+   "peak": 323.6300048828125,
+   "last_checked": "2026-12-08",
+   "now": 309.02,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 297.83,
+   "ret": -5.23,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "AAPL",
+   "kind": "morning",
+   "entry_date": "2026-11-25",
+   "entry": 355.58,
+   "stop": 339.53,
+   "peak": 358.5400085449219,
+   "last_checked": "2026-12-08",
+   "now": 352.27,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 341.43,
+   "ret": -3.98,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "PPG",
+   "kind": "midday",
+   "entry_date": "2026-11-25",
+   "entry": 124.61,
+   "stop": 118.14,
+   "peak": 125.44000244140625,
+   "last_checked": "2026-12-08",
+   "now": 123.14,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 118.14,
+   "ret": -5.19,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "CUBE",
+   "kind": "midday",
+   "entry_date": "2026-11-25",
+   "entry": 45.47,
+   "stop": 43.9,
+   "peak": 45.650001525878906,
+   "last_checked": "2026-12-08",
+   "now": 44.32,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 43.69,
+   "ret": -3.91,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "FAST",
+   "kind": "midday",
+   "entry_date": "2026-11-27",
+   "entry": 53.41,
+   "stop": 50.79,
+   "peak": 54.33000183105469,
+   "last_checked": "2026-12-08",
+   "now": 53.44,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 51.69,
+   "ret": -3.22,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "NSC",
+   "kind": "midday",
+   "entry_date": "2026-11-27",
+   "entry": 327.4,
+   "stop": 312.0,
+   "peak": 338.9100036621094,
+   "last_checked": "2026-12-08",
+   "now": 329.77,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 321.31,
+   "ret": -1.86,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "THG",
+   "kind": "midday",
+   "entry_date": "2026-11-27",
+   "entry": 246.93,
+   "stop": 238.09,
+   "peak": 246.93,
+   "last_checked": "2026-12-08",
+   "now": 239.59,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 235.61,
+   "ret": -4.58,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "NUE",
+   "kind": "midday",
+   "entry_date": "2026-12-03",
+   "entry": 262.73,
+   "stop": 244.56,
+   "peak": 274.1600036621094,
+   "last_checked": "2026-12-08",
+   "now": 266.22,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 252.93,
+   "ret": -3.73,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "OKTA",
+   "kind": "midday",
+   "entry_date": "2026-12-03",
+   "entry": 236.18,
+   "stop": 201.51,
+   "peak": 236.18,
+   "last_checked": "2026-12-08",
+   "now": 208.56,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 196.28,
+   "ret": -16.89,
+   "reason": "stop-loss"
+  },
+  {
+   "ticker": "ANET",
+   "kind": "midday",
+   "entry_date": "2026-12-03",
+   "entry": 201.85,
+   "stop": 175.01,
+   "peak": 201.85,
+   "last_checked": "2026-12-08",
+   "now": 195.0,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 188.07,
+   "ret": -6.83,
+   "reason": "below 50-day avg"
+  },
+  {
+   "ticker": "NEM",
+   "kind": "midday",
+   "entry_date": "2026-12-09",
+   "entry": 114.58,
+   "stop": 105.69,
+   "peak": 114.58,
+   "last_checked": "2026-12-09",
+   "now": 114.58,
+   "tier": "high",
+   "exit_date": "2026-12-10",
+   "exit": 107.53,
+   "ret": -6.15,
+   "reason": "below 50-day avg"
   }
  ],
  "summary": {
-  "open": 65,
-  "closed": 85,
-  "win_rate": 1.2,
-  "avg_ret": -4.64,
+  "open": 46,
+  "closed": 104,
+  "win_rate": 1.0,
+  "avg_ret": -4.69,
   "avg_win": 5.47,
-  "avg_loss": -4.76,
+  "avg_loss": -4.79,
   "morning": {
-   "closed": 20,
-   "win_rate": 5.0,
-   "avg_ret": -5.37,
+   "closed": 22,
+   "win_rate": 4.5,
+   "avg_ret": -5.3,
    "avg_win": 5.47,
-   "avg_loss": -5.95
+   "avg_loss": -5.82
   },
   "midday": {
-   "closed": 65,
+   "closed": 82,
    "win_rate": 0.0,
-   "avg_ret": -4.41,
+   "avg_ret": -4.53,
    "avg_win": null,
-   "avg_loss": -4.41
+   "avg_loss": -4.53
   }
  }
 }

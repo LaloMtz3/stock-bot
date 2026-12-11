@@ -1,39 +1,6 @@
 {
  "date": "2026-12-10",
- "buys": {
-  "ATI": {
-   "price": 210.19,
-   "stop": 191.54,
-   "sma50": 183.01,
-   "time": "morning",
-   "now": 210.19,
-   "since": 0.0
-  },
-  "NEM": {
-   "price": 114.58,
-   "stop": 105.69,
-   "sma50": 112.0,
-   "time": "morning",
-   "now": 114.58,
-   "since": 0.0
-  },
-  "BTSG": {
-   "price": 67.92,
-   "stop": 62.66,
-   "sma50": 64.96,
-   "time": "morning",
-   "now": 67.92,
-   "since": 0.0
-  },
-  "JAZZ": {
-   "price": 255.33,
-   "stop": 238.25,
-   "sma50": 231.07,
-   "time": "morning",
-   "now": 255.33,
-   "since": 0.0
-  }
- },
+ "buys": {},
  "cancelled": [],
  "sell_alerts": []
 }
