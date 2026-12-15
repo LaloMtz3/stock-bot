@@ -1,6 +1,15 @@
 {
- "date": "2026-12-12",
- "buys": {},
+ "date": "2026-12-15",
+ "buys": {
+  "MMS": {
+   "price": 65.08,
+   "stop": 60.25,
+   "sma50": 62.29,
+   "time": "morning",
+   "now": 65.08,
+   "since": 0.0
+  }
+ },
  "cancelled": [],
  "sell_alerts": []
 }
