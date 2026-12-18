@@ -6,48 +6,48 @@
    "stop": 443.22,
    "sma50": 496.19,
    "time": "morning",
-   "now": 513.39,
-   "since": 1.22
+   "now": 512.84,
+   "since": 1.12
   },
   "ENTG": {
    "price": 161.46,
    "stop": 138.97,
    "sma50": 145.85,
    "time": "morning",
-   "now": 160.1,
-   "since": -0.84
+   "now": 159.95,
+   "since": -0.94
   },
   "P": {
    "price": 127.02,
    "stop": 112.93,
    "sma50": 116.94,
    "time": "morning",
-   "now": 131.59,
-   "since": 3.6
+   "now": 133.66,
+   "since": 5.23
   },
   "NTAP": {
    "price": 190.74,
    "stop": 171.42,
    "sma50": 190.03,
    "time": "morning",
-   "now": 197.08,
-   "since": 3.32
+   "now": 198.07,
+   "since": 3.84
   },
   "SNX": {
    "price": 240.72,
    "stop": 221.83,
    "sma50": 238.21,
    "time": "morning",
-   "now": 245.32,
-   "since": 1.91
+   "now": 246.18,
+   "since": 2.27
   },
   "OKTA": {
    "price": 223.46,
    "stop": 188.71,
    "sma50": 202.86,
    "time": "1pm",
-   "now": 223.46,
-   "since": 0.0
+   "now": 223.88,
+   "since": 0.19
   }
  },
  "cancelled": [],
