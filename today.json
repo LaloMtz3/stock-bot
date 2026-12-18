@@ -1,44 +1,44 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "buys": {
   "AMD": {
-   "price": 500.41,
-   "stop": 437.54,
-   "sma50": 496.05,
-   "time": "1pm",
+   "price": 507.18,
+   "stop": 443.22,
+   "sma50": 496.19,
+   "time": "morning",
    "now": 507.18,
-   "since": 1.35
-  },
-  "NTAP": {
-   "price": 190.09,
-   "stop": 170.89,
-   "sma50": 190.02,
-   "time": "1pm",
-   "now": 190.74,
-   "since": 0.34
-  },
-  "P": {
-   "price": 126.32,
-   "stop": 112.22,
-   "sma50": 116.93,
-   "time": "1pm",
-   "now": 127.02,
-   "since": 0.55
+   "since": 0.0
   },
   "ENTG": {
    "price": 161.46,
    "stop": 138.97,
    "sma50": 145.85,
-   "time": "3pm",
+   "time": "morning",
    "now": 161.46,
    "since": 0.0
   },
-  "OKTA": {
-   "price": 212.77,
-   "stop": 178.05,
-   "sma50": 202.8,
-   "time": "3pm",
-   "now": 212.77,
+  "P": {
+   "price": 127.02,
+   "stop": 112.93,
+   "sma50": 116.94,
+   "time": "morning",
+   "now": 127.02,
+   "since": 0.0
+  },
+  "NTAP": {
+   "price": 190.74,
+   "stop": 171.42,
+   "sma50": 190.03,
+   "time": "morning",
+   "now": 190.74,
+   "since": 0.0
+  },
+  "SNX": {
+   "price": 240.72,
+   "stop": 221.83,
+   "sma50": 238.21,
+   "time": "morning",
+   "now": 240.72,
    "since": 0.0
   }
  },
