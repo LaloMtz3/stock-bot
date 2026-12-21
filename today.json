@@ -1,53 +1,77 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "buys": {
-  "AMD": {
-   "price": 507.18,
-   "stop": 443.22,
-   "sma50": 496.19,
+  "OKTA": {
+   "price": 223.88,
+   "stop": 189.13,
+   "sma50": 202.87,
    "time": "morning",
-   "now": 512.84,
-   "since": 1.12
+   "now": 223.88,
+   "since": 0.0
   },
   "ENTG": {
-   "price": 161.46,
-   "stop": 138.97,
-   "sma50": 145.85,
+   "price": 159.95,
+   "stop": 138.0,
+   "sma50": 145.8,
    "time": "morning",
    "now": 159.95,
-   "since": -0.94
-  },
-  "P": {
-   "price": 127.02,
-   "stop": 112.93,
-   "sma50": 116.94,
-   "time": "morning",
-   "now": 133.66,
-   "since": 5.23
-  },
-  "NTAP": {
-   "price": 190.74,
-   "stop": 171.42,
-   "sma50": 190.03,
-   "time": "morning",
-   "now": 198.07,
-   "since": 3.84
+   "since": 0.0
   },
   "SNX": {
-   "price": 240.72,
-   "stop": 221.83,
-   "sma50": 238.21,
+   "price": 246.18,
+   "stop": 226.69,
+   "sma50": 237.79,
    "time": "morning",
    "now": 246.18,
-   "since": 2.27
+   "since": 0.0
   },
-  "OKTA": {
-   "price": 223.46,
-   "stop": 188.71,
-   "sma50": 202.86,
-   "time": "1pm",
-   "now": 223.88,
-   "since": 0.19
+  "NTAP": {
+   "price": 198.07,
+   "stop": 178.81,
+   "sma50": 189.38,
+   "time": "morning",
+   "now": 198.07,
+   "since": 0.0
+  },
+  "TXN": {
+   "price": 299.9,
+   "stop": 274.74,
+   "sma50": 286.92,
+   "time": "morning",
+   "now": 299.9,
+   "since": 0.0
+  },
+  "BTSG": {
+   "price": 69.54,
+   "stop": 63.84,
+   "sma50": 65.89,
+   "time": "morning",
+   "now": 69.54,
+   "since": 0.0
+  },
+  "META": {
+   "price": 712.46,
+   "stop": 661.02,
+   "sma50": 649.26,
+   "time": "morning",
+   "now": 712.46,
+   "since": 0.0
+  },
+  "ILMN": {
+   "price": 233.47,
+   "stop": 211.83,
+   "sma50": 231.0,
+   "time": "morning",
+   "now": 233.47,
+   "since": 0.0
+  },
+  "SN": {
+   "price": 253.02,
+   "stop": 235.02,
+   "sma50": 221.95,
+   "time": "morning",
+   "now": 253.02,
+   "since": 0.0
   }
  },
  "cancelled": [],
