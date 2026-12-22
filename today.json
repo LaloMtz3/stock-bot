@@ -6,88 +6,88 @@
    "stop": 189.13,
    "sma50": 202.87,
    "time": "morning",
-   "now": 224.23,
-   "since": 0.16
+   "now": 223.88,
+   "since": 0.0
   },
   "ENTG": {
    "price": 159.95,
    "stop": 138.0,
    "sma50": 145.8,
    "time": "morning",
-   "now": 156.83,
-   "since": -1.95
+   "now": 159.95,
+   "since": 0.0
   },
   "SNX": {
    "price": 246.18,
    "stop": 226.69,
    "sma50": 237.79,
    "time": "morning",
-   "now": 242.83,
-   "since": -1.36
+   "now": 246.18,
+   "since": 0.0
   },
   "NTAP": {
    "price": 198.07,
    "stop": 178.81,
    "sma50": 189.38,
    "time": "morning",
-   "now": 198.4,
-   "since": 0.17
+   "now": 198.07,
+   "since": 0.0
   },
   "TXN": {
    "price": 299.9,
    "stop": 274.74,
    "sma50": 286.92,
    "time": "morning",
-   "now": 299.03,
-   "since": -0.29
+   "now": 299.9,
+   "since": 0.0
   },
   "BTSG": {
    "price": 69.54,
    "stop": 63.84,
    "sma50": 65.89,
    "time": "morning",
-   "now": 69.55,
-   "since": 0.01
+   "now": 69.54,
+   "since": 0.0
   },
   "META": {
    "price": 712.46,
    "stop": 661.02,
    "sma50": 649.26,
    "time": "morning",
-   "now": 722.49,
-   "since": 1.41
+   "now": 712.46,
+   "since": 0.0
   },
   "ILMN": {
    "price": 233.47,
    "stop": 211.83,
    "sma50": 231.0,
    "time": "morning",
-   "now": 237.82,
-   "since": 1.86
+   "now": 233.47,
+   "since": 0.0
   },
   "SN": {
    "price": 253.02,
    "stop": 235.02,
    "sma50": 221.95,
    "time": "morning",
-   "now": 253.36,
-   "since": 0.13
+   "now": 253.02,
+   "since": 0.0
   },
   "ATI": {
    "price": 216.01,
    "stop": 201.35,
    "sma50": 185.49,
    "time": "4pm",
-   "now": 216.01,
-   "since": 0.0
+   "now": 212.02,
+   "since": -1.85
   },
   "CVNA": {
    "price": 81.05,
    "stop": 75.29,
    "sma50": 69.28,
    "time": "4pm",
-   "now": 81.05,
-   "since": 0.0
+   "now": 79.66,
+   "since": -1.71
   }
  },
  "cancelled": [],
