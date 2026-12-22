@@ -6,15 +6,23 @@
    "stop": 75.29,
    "sma50": 69.28,
    "time": "morning",
-   "now": 81.05,
-   "since": 0.0
+   "now": 81.01,
+   "since": -0.05
   },
   "ATI": {
    "price": 216.01,
    "stop": 201.35,
    "sma50": 185.49,
    "time": "morning",
-   "now": 216.01,
+   "now": 214.52,
+   "since": -0.69
+  },
+  "P": {
+   "price": 135.26,
+   "stop": 120.79,
+   "sma50": 115.85,
+   "time": "2pm",
+   "now": 135.26,
    "since": 0.0
   }
  },
