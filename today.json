@@ -1,29 +1,13 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "buys": {
-  "CVNA": {
-   "price": 81.05,
-   "stop": 75.29,
-   "sma50": 69.28,
+  "ENTG": {
+   "price": 156.83,
+   "stop": 135.01,
+   "sma50": 145.63,
    "time": "morning",
-   "now": 81.02,
-   "since": -0.04
-  },
-  "ATI": {
-   "price": 216.01,
-   "stop": 201.35,
-   "sma50": 185.49,
-   "time": "morning",
-   "now": 215.07,
-   "since": -0.44
-  },
-  "P": {
-   "price": 135.26,
-   "stop": 120.79,
-   "sma50": 115.85,
-   "time": "2pm",
-   "now": 136.57,
-   "since": 0.97
+   "now": 156.83,
+   "since": 0.0
   }
  },
  "cancelled": [],
