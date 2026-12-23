@@ -6,10 +6,28 @@
    "stop": 135.01,
    "sma50": 145.63,
    "time": "morning",
-   "now": 156.83,
+   "now": 145.55,
+   "since": -7.19
+  },
+  "HPE": {
+   "price": 49.88,
+   "stop": 44.86,
+   "sma50": 49.54,
+   "time": "2pm",
+   "now": 49.88,
+   "since": 0.0
+  },
+  "LDOS": {
+   "price": 139.44,
+   "stop": 129.88,
+   "sma50": 133.32,
+   "time": "2pm",
+   "now": 139.44,
    "since": 0.0
   }
  },
- "cancelled": [],
+ "cancelled": [
+  "ENTG"
+ ],
  "sell_alerts": []
 }
