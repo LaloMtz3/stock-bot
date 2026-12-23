@@ -6,16 +6,16 @@
    "stop": 135.01,
    "sma50": 145.63,
    "time": "morning",
-   "now": 145.55,
-   "since": -7.19
+   "now": 146.22,
+   "since": -6.77
   },
   "HPE": {
    "price": 49.88,
    "stop": 44.86,
    "sma50": 49.54,
    "time": "2pm",
-   "now": 49.88,
-   "since": 0.0
+   "now": 49.95,
+   "since": 0.14
   },
   "LDOS": {
    "price": 139.44,
@@ -23,6 +23,14 @@
    "sma50": 133.32,
    "time": "2pm",
    "now": 139.44,
+   "since": 0.0
+  },
+  "ISRG": {
+   "price": 436.0,
+   "stop": 410.3,
+   "sma50": 430.32,
+   "time": "4pm",
+   "now": 436.0,
    "since": 0.0
   }
  },
