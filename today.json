@@ -1,41 +1,23 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "buys": {
-  "ENTG": {
-   "price": 156.83,
-   "stop": 135.01,
-   "sma50": 145.63,
-   "time": "morning",
-   "now": 146.22,
-   "since": -6.77
-  },
-  "HPE": {
-   "price": 49.88,
-   "stop": 44.86,
-   "sma50": 49.54,
-   "time": "2pm",
-   "now": 49.95,
-   "since": 0.14
-  },
-  "LDOS": {
-   "price": 139.44,
-   "stop": 129.88,
-   "sma50": 133.32,
-   "time": "2pm",
-   "now": 139.44,
-   "since": 0.0
-  },
   "ISRG": {
    "price": 436.0,
-   "stop": 410.3,
-   "sma50": 430.32,
-   "time": "4pm",
+   "stop": 411.07,
+   "sma50": 430.51,
+   "time": "morning",
    "now": 436.0,
+   "since": 0.0
+  },
+  "AMD": {
+   "price": 487.62,
+   "stop": 423.08,
+   "sma50": 487.24,
+   "time": "morning",
+   "now": 487.62,
    "since": 0.0
   }
  },
- "cancelled": [
-  "ENTG"
- ],
+ "cancelled": [],
  "sell_alerts": []
 }
