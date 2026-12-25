@@ -1,65 +1,47 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "buys": {
-  "ISRG": {
-   "price": 436.0,
-   "stop": 411.07,
-   "sma50": 430.51,
-   "time": "morning",
-   "now": 438.28,
-   "since": 0.52
-  },
-  "AMD": {
-   "price": 487.62,
-   "stop": 423.08,
-   "sma50": 487.24,
-   "time": "morning",
-   "now": 481.1,
-   "since": -1.34
-  },
   "OKTA": {
    "price": 230.47,
    "stop": 204.02,
    "sma50": 203.15,
-   "time": "2pm",
+   "time": "morning",
    "now": 230.47,
-   "since": 0.0
-  },
-  "FTNT": {
-   "price": 202.14,
-   "stop": 182.59,
-   "sma50": 155.97,
-   "time": "2pm",
-   "now": 202.14,
-   "since": 0.0
-  },
-  "HUM": {
-   "price": 435.11,
-   "stop": 402.77,
-   "sma50": 420.98,
-   "time": "2pm",
-   "now": 435.11,
    "since": 0.0
   },
   "BTSG": {
    "price": 69.23,
    "stop": 63.89,
    "sma50": 66.35,
-   "time": "2pm",
+   "time": "morning",
    "now": 69.23,
    "since": 0.0
   },
-  "ATI": {
-   "price": 224.32,
-   "stop": 210.12,
-   "sma50": 187.4,
-   "time": "2pm",
-   "now": 224.32,
+  "FTNT": {
+   "price": 202.14,
+   "stop": 182.59,
+   "sma50": 155.97,
+   "time": "morning",
+   "now": 202.14,
+   "since": 0.0
+  },
+  "HUM": {
+   "price": 435.11,
+   "stop": 402.84,
+   "sma50": 420.14,
+   "time": "morning",
+   "now": 435.11,
+   "since": 0.0
+  },
+  "TXN": {
+   "price": 293.69,
+   "stop": 270.52,
+   "sma50": 287.92,
+   "time": "morning",
+   "now": 293.69,
    "since": 0.0
   }
  },
- "cancelled": [
-  "AMD"
- ],
+ "cancelled": [],
  "sell_alerts": []
 }
