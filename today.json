@@ -40,6 +40,14 @@
    "time": "morning",
    "now": 293.69,
    "since": 0.0
+  },
+  "ATI": {
+   "price": 224.32,
+   "stop": 210.12,
+   "sma50": 187.4,
+   "time": "2pm",
+   "now": 224.32,
+   "since": 0.0
   }
  },
  "cancelled": [],
