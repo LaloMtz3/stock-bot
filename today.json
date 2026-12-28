@@ -1,52 +1,20 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "buys": {
-  "OKTA": {
-   "price": 230.47,
-   "stop": 204.02,
-   "sma50": 203.15,
+  "VLO": {
+   "price": 366.07,
+   "stop": 344.12,
+   "sma50": 365.26,
    "time": "morning",
-   "now": 230.47,
+   "now": 366.07,
    "since": 0.0
   },
-  "BTSG": {
-   "price": 69.23,
-   "stop": 63.89,
-   "sma50": 66.35,
+  "NTAP": {
+   "price": 200.73,
+   "stop": 185.22,
+   "sma50": 186.51,
    "time": "morning",
-   "now": 69.23,
-   "since": 0.0
-  },
-  "FTNT": {
-   "price": 202.14,
-   "stop": 182.59,
-   "sma50": 155.97,
-   "time": "morning",
-   "now": 202.14,
-   "since": 0.0
-  },
-  "HUM": {
-   "price": 435.11,
-   "stop": 402.84,
-   "sma50": 420.14,
-   "time": "morning",
-   "now": 435.11,
-   "since": 0.0
-  },
-  "TXN": {
-   "price": 293.69,
-   "stop": 270.52,
-   "sma50": 287.92,
-   "time": "morning",
-   "now": 293.69,
-   "since": 0.0
-  },
-  "ATI": {
-   "price": 224.32,
-   "stop": 210.12,
-   "sma50": 187.4,
-   "time": "2pm",
-   "now": 224.32,
+   "now": 200.73,
    "since": 0.0
   }
  },
