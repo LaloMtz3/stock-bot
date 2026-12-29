@@ -16,6 +16,22 @@
    "time": "morning",
    "now": 200.73,
    "since": 0.0
+  },
+  "OKTA": {
+   "price": 230.97,
+   "stop": 207.42,
+   "sma50": 203.6,
+   "time": "6pm",
+   "now": 230.97,
+   "since": 0.0
+  },
+  "HUM": {
+   "price": 439.91,
+   "stop": 408.07,
+   "sma50": 420.33,
+   "time": "6pm",
+   "now": 439.91,
+   "since": 0.0
   }
  },
  "cancelled": [],
