@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "buys": {
   "VLO": {
    "price": 366.07,
@@ -11,43 +11,11 @@
   },
   "NTAP": {
    "price": 200.73,
-   "stop": 185.22,
+   "stop": 185.23,
    "sma50": 186.51,
    "time": "morning",
    "now": 200.73,
    "since": 0.0
-  },
-  "OKTA": {
-   "price": 230.97,
-   "stop": 207.42,
-   "sma50": 203.6,
-   "time": "6pm",
-   "now": 230.97,
-   "since": 0.0
-  },
-  "HUM": {
-   "price": 439.91,
-   "stop": 408.07,
-   "sma50": 420.33,
-   "time": "6pm",
-   "now": 439.91,
-   "since": 0.0
-  },
-  "BTSG": {
-   "price": 69.23,
-   "stop": 63.89,
-   "sma50": 66.35,
-   "time": "7pm",
-   "now": 69.1,
-   "since": -0.19
-  },
-  "FTNT": {
-   "price": 202.14,
-   "stop": 182.59,
-   "sma50": 155.97,
-   "time": "7pm",
-   "now": 202.79,
-   "since": 0.32
   }
  },
  "cancelled": [],
