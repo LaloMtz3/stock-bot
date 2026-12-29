@@ -6,16 +6,16 @@
    "stop": 344.12,
    "sma50": 365.26,
    "time": "morning",
-   "now": 366.07,
-   "since": 0.0
+   "now": 377.71,
+   "since": 3.18
   },
   "NTAP": {
    "price": 200.73,
    "stop": 185.23,
    "sma50": 186.51,
    "time": "morning",
-   "now": 200.73,
-   "since": 0.0
+   "now": 201.59,
+   "since": 0.43
   }
  },
  "cancelled": [],
