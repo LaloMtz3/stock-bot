@@ -6,31 +6,47 @@
    "stop": 344.12,
    "sma50": 365.26,
    "time": "morning",
-   "now": 366.07,
-   "since": 0.0
+   "now": 365.52,
+   "since": -0.15
   },
   "NTAP": {
    "price": 200.73,
    "stop": 185.22,
    "sma50": 186.51,
    "time": "morning",
-   "now": 200.73,
-   "since": 0.0
+   "now": 206.18,
+   "since": 2.72
   },
   "OKTA": {
    "price": 230.97,
    "stop": 207.42,
    "sma50": 203.6,
    "time": "6pm",
-   "now": 230.97,
-   "since": 0.0
+   "now": 230.47,
+   "since": -0.22
   },
   "HUM": {
    "price": 439.91,
    "stop": 408.07,
    "sma50": 420.33,
    "time": "6pm",
-   "now": 439.91,
+   "now": 435.11,
+   "since": -1.09
+  },
+  "BTSG": {
+   "price": 69.23,
+   "stop": 63.89,
+   "sma50": 66.35,
+   "time": "7pm",
+   "now": 69.23,
+   "since": 0.0
+  },
+  "FTNT": {
+   "price": 202.14,
+   "stop": 182.59,
+   "sma50": 155.97,
+   "time": "7pm",
+   "now": 202.14,
    "since": 0.0
   }
  },
