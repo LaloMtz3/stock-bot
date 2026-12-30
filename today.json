@@ -6,16 +6,40 @@
    "stop": 344.12,
    "sma50": 365.26,
    "time": "morning",
-   "now": 377.71,
-   "since": 3.18
+   "now": 366.07,
+   "since": 0.0
   },
   "NTAP": {
    "price": 200.73,
    "stop": 185.23,
    "sma50": 186.51,
    "time": "morning",
-   "now": 201.59,
-   "since": 0.43
+   "now": 200.73,
+   "since": 0.0
+  },
+  "HPE": {
+   "price": 49.92,
+   "stop": 45.31,
+   "sma50": 48.73,
+   "time": "7pm",
+   "now": 49.92,
+   "since": 0.0
+  },
+  "HUM": {
+   "price": 439.91,
+   "stop": 408.07,
+   "sma50": 420.33,
+   "time": "7pm",
+   "now": 439.91,
+   "since": 0.0
+  },
+  "OKTA": {
+   "price": 230.97,
+   "stop": 207.42,
+   "sma50": 203.6,
+   "time": "7pm",
+   "now": 230.97,
+   "since": 0.0
   }
  },
  "cancelled": [],
