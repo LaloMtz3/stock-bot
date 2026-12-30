@@ -6,23 +6,31 @@
    "stop": 220.52,
    "sma50": 204.71,
    "time": "morning",
-   "now": 242.5,
-   "since": 0.0
+   "now": 254.05,
+   "since": 4.76
   },
   "NTAP": {
    "price": 201.59,
    "stop": 186.8,
    "sma50": 186.46,
    "time": "morning",
-   "now": 201.59,
-   "since": 0.0
+   "now": 206.05,
+   "since": 2.21
   },
   "FTNT": {
    "price": 208.01,
    "stop": 191.61,
    "sma50": 157.16,
    "time": "morning",
-   "now": 208.01,
+   "now": 214.82,
+   "since": 3.27
+  },
+  "HPE": {
+   "price": 49.43,
+   "stop": 45.25,
+   "sma50": 48.49,
+   "time": "3pm",
+   "now": 49.43,
    "since": 0.0
   }
  },
