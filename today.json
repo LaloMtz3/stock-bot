@@ -1,44 +1,28 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "buys": {
-  "VLO": {
-   "price": 366.07,
-   "stop": 344.12,
-   "sma50": 365.26,
+  "OKTA": {
+   "price": 242.5,
+   "stop": 220.52,
+   "sma50": 204.71,
    "time": "morning",
-   "now": 366.07,
+   "now": 242.5,
    "since": 0.0
   },
   "NTAP": {
-   "price": 200.73,
-   "stop": 185.23,
-   "sma50": 186.51,
+   "price": 201.59,
+   "stop": 186.8,
+   "sma50": 186.46,
    "time": "morning",
-   "now": 200.73,
+   "now": 201.59,
    "since": 0.0
   },
-  "HPE": {
-   "price": 49.92,
-   "stop": 45.31,
-   "sma50": 48.73,
-   "time": "7pm",
-   "now": 49.92,
-   "since": 0.0
-  },
-  "HUM": {
-   "price": 439.91,
-   "stop": 408.07,
-   "sma50": 420.33,
-   "time": "7pm",
-   "now": 439.91,
-   "since": 0.0
-  },
-  "OKTA": {
-   "price": 230.97,
-   "stop": 207.42,
-   "sma50": 203.6,
-   "time": "7pm",
-   "now": 230.97,
+  "FTNT": {
+   "price": 208.01,
+   "stop": 191.61,
+   "sma50": 157.16,
+   "time": "morning",
+   "now": 208.01,
    "since": 0.0
   }
  },
