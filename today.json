@@ -1,37 +1,21 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "buys": {
-  "OKTA": {
-   "price": 242.5,
-   "stop": 220.52,
-   "sma50": 204.71,
+  "HPE": {
+   "price": 49.44,
+   "stop": 45.26,
+   "sma50": 48.49,
    "time": "morning",
-   "now": 254.05,
-   "since": 4.76
+   "now": 49.44,
+   "since": 0.0
   },
   "NTAP": {
-   "price": 201.59,
-   "stop": 186.8,
-   "sma50": 186.46,
+   "price": 206.05,
+   "stop": 191.49,
+   "sma50": 186.44,
    "time": "morning",
    "now": 206.05,
-   "since": 2.21
-  },
-  "FTNT": {
-   "price": 208.01,
-   "stop": 191.61,
-   "sma50": 157.16,
-   "time": "morning",
-   "now": 214.82,
-   "since": 3.27
-  },
-  "HPE": {
-   "price": 49.43,
-   "stop": 45.25,
-   "sma50": 48.49,
-   "time": "3pm",
-   "now": 49.44,
-   "since": 0.02
+   "since": 0.0
   }
  },
  "cancelled": [],
