@@ -6,26 +6,28 @@
    "stop": 45.26,
    "sma50": 48.49,
    "time": "morning",
-   "now": 48.69,
-   "since": -1.52
+   "now": 49.44,
+   "since": 0.0
   },
   "NTAP": {
    "price": 206.05,
    "stop": 191.49,
    "sma50": 186.44,
    "time": "morning",
-   "now": 202.35,
-   "since": -1.8
+   "now": 206.05,
+   "since": 0.0
   },
   "PBF": {
    "price": 65.07,
    "stop": 59.53,
    "sma50": 65.06,
    "time": "3pm",
-   "now": 65.07,
-   "since": 0.0
+   "now": 62.69,
+   "since": -3.66
   }
  },
- "cancelled": [],
+ "cancelled": [
+  "PBF"
+ ],
  "sell_alerts": []
 }
